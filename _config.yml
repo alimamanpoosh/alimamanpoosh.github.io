@@ -7,10 +7,10 @@
 
 # Site Settings
 locale: "en-US"
-title: "Ali M’amanpoosh / Academic Portfolio"
+title: "Ali Mamanpoosh | AI Researcher"
 title_separator: "-"
-name: &name "Ali M’amanpoosh"
-description: &description "Researcher at University of Isfahan"
+name: &name "Ali Mamanpoosh"
+description: &description "AI researcher working on vision-language reasoning, privacy-preserving RAG, and multimodal knowledge graphs"
 url: https://alimamanpoosh.github.io
 baseurl: ""
 repository: "alimamanpoosh/alimamanpoosh.github.io"
@@ -77,10 +77,10 @@ analytics:
 
 # Site Author
 author:
-  name: "Ali M’amanpoosh"
-  bio: "B.Sc. in Computer Engineering"
+  name: "Ali Mamanpoosh"
+  bio: "AI researcher · Incoming M.Sc. in Computer Science"
   location: "Isfahan"
-  employer: "University of Isfahan"
+  employer: "University of Milan"
   email: "ali.mamanpoosh2002@gmail.com"
   github: "https://github.com/alimamanpoosh"
   LinkedIn: "ali-mamanpoosh-742897222"
