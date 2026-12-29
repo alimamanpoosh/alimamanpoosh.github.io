@@ -11,7 +11,7 @@ title: "Ali Mamanpoosh | AI Researcher"
 title_separator: "-"
 name: &name "Ali Mamanpoosh"
 description: &description "AI researcher working on vision-language reasoning, privacy-preserving RAG, and multimodal knowledge graphs"
-url: https://alimamanpoosh.github.io
+url: https://alimamanpoosh.cv
 baseurl: ""
 repository: "alimamanpoosh/alimamanpoosh.github.io"
 teaser:
